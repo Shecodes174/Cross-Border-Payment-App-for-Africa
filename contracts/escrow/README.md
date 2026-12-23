@@ -8,6 +8,7 @@ A trustless, on-chain escrow contract for USDC remittances on the Stellar networ
 - [Public Function ABI](#public-function-abi)
 - [Event Schemas](#event-schemas)
 - [Storage Layout](#storage-layout)
+- [Escrow Lifecycle and Timing](#escrow-lifecycle-and-timing)
 - [Getting Started](#getting-started)
 - [Deployment](#deployment)
 - [Deployed Contract IDs](#deployed-contract-ids)
